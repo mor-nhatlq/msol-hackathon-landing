@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MSOL Hackathon — Agentic Innovation | 23/7 – 14/8</title>
+  <meta name="description" content="MSOL Agentic Innovation Hackathon — sân chơi sáng tạo đầu tiên của MSOL. Ứng dụng AI/Agentic AI vào công việc thực tế. Đăng ký từ 23/7, Demo Day 14/8. Tổng giải thưởng 6.000.000đ." />
+  <meta property="og:title" content="MSOL Hackathon — Agentic Innovation" />
+  <meta property="og:description" content="14 ngày bứt phá cùng Agentic AI. Đăng ký từ 23/7 — Demo Day 14/8. Tổng giải thưởng 6.000.000đ." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mor-nhatlq.github.io/msol-hackathon-landing/" />
+  <meta property="og:image" content="https://mor-nhatlq.github.io/msol-hackathon-landing/assets/og-image.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%23D4E84E'/><text x='50' y='68' font-size='52' font-family='monospace' font-weight='bold' text-anchor='middle'>AI</text></svg>" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng, tới nội dung chính</a>
+  <div class="grid-backdrop" aria-hidden="true"></div>
+
+  <!-- ======================= NAV ======================= -->
+  <header class="nav" id="nav">
+    <div class="shell nav__inner">
+      <a class="brand" href="#top" aria-label="MSOL Hackathon — Agentic Innovation, về đầu trang">
+        <span class="brand__top">MSOL Hackathon</span>
+        <span class="brand__tag">Agentic Innovation</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Mở menu">
+        <span></span>
+      </button>
+      <nav class="nav__links" id="nav-links" aria-label="Điều hướng chính">
+        <a href="#about">Về cuộc thi</a>
+        <a href="#topics">Chủ đề</a>
+        <a href="#timeline">Lịch trình</a>
+        <a href="#prizes">Giải thưởng</a>
+        <a href="#rules">Thể lệ</a>
+        <a class="btn btn--lime btn--sm" href="#register">Join now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" id="top">
+      <div class="shell hero__grid">
+        <div>
+          <p class="hero__kicker">
+            <span aria-hidden="true">🤖</span> Sân chơi sáng tạo đầu tiên của MSOL
+          </p>
+          <h1 class="hero__title">
+            <span class="hero__title-line">MSOL Hackathon</span>
+            <span class="hero__label">Agentic Innovation</span>
+          </h1>
+          <p class="hero__lede">
+            Biến ý tưởng thành sản phẩm AI thực thụ trong <strong>14 ngày bứt phá</strong>.
+            Ứng dụng Agentic AI để giải quyết vấn đề thật trong công việc —
+            học hỏi, kết nối và bứt phá cùng đồng đội.
+          </p>
+          <div class="hero__meta">
+            <span class="chip"><span class="chip__dot" aria-hidden="true"></span> Diễn ra: 23/7 – 14/8</span>
+            <span class="chip chip--ghost">Team 3–8 người</span>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#register">Join now →</a>
+            <a class="btn btn--ghost" href="#timeline">Xem lịch trình</a>
+          </div>
+          <dl class="hero__stats">
+            <div>
+              <dt class="hero__stat-label">Tổng giải thưởng</dt>
+              <dd class="hero__stat-value">6.000.000đ</dd>
+            </div>
+            <div>
+              <dt class="hero__stat-label">Build dự án</dt>
+              <dd class="hero__stat-value">14 ngày</dd>
+            </div>
+            <div>
+              <dt class="hero__stat-label">SDLC &amp; Enterprise</dt>
+              <dd class="hero__stat-value">2 chủ đề</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero__poster">
+          <figure class="poster">
+            <img src="assets/hero-poster.gif" alt="Poster MSOL Hackathon Agentic Innovation: khối chữ AI 3D màu lime cùng bộ não mạch điện, robot mascot và bánh răng. Diễn ra 23/7 – 14/8." width="1080" height="1350" fetchpriority="high" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= COUNTDOWN ======================= -->
+    <section class="section--tight" aria-label="Đếm ngược tới hạn chót">
+      <div class="shell">
+        <!-- Đổi mốc đếm ngược: sửa data-deadline + 2 nhãn dưới đây, không cần sửa JS -->
+        <div class="countdown" id="countdown"
+             data-deadline="2026-07-30T00:00:00+07:00"
+             data-expired-label="Kick-off đã bắt đầu — hẹn gặp tại Phòng họp 1! 🚀">
+          <p class="countdown__label" id="countdown-label">Đếm ngược tới Kick-off — 30/7</p>
+          <div class="countdown__unit"><div class="countdown__num" data-unit="days">--</div><div class="countdown__unit-label">Ngày</div></div>
+          <span class="countdown__sep" aria-hidden="true">:</span>
+          <div class="countdown__unit"><div class="countdown__num" data-unit="hours">--</div><div class="countdown__unit-label">Giờ</div></div>
+          <span class="countdown__sep" aria-hidden="true">:</span>
+          <div class="countdown__unit"><div class="countdown__num" data-unit="minutes">--</div><div class="countdown__unit-label">Phút</div></div>
+          <span class="countdown__sep" aria-hidden="true">:</span>
+          <div class="countdown__unit"><div class="countdown__num" data-unit="seconds">--</div><div class="countdown__unit-label">Giây</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= VỀ CUỘC THI ======================= -->
+    <section class="section" id="about">
+      <div class="shell about__grid">
+        <div class="reveal">
+          <div class="section__head" style="margin-bottom: 0;">
+            <p class="eyebrow">Về cuộc thi</p>
+            <h2 class="section__title">Vì sao có <span class="hl">Hackathon</span> này?</h2>
+            <p class="section__lede">
+              MSOL Agentic Innovation Hackathon là sân chơi sáng tạo đầu tiên của MSOL,
+              được tổ chức nhằm thúc đẩy năng lực ứng dụng AI vào công việc thực tế.
+            </p>
+          </div>
+          <ul class="about__list">
+            <li class="about__item">
+              <span class="about__badge" aria-hidden="true">01</span>
+              <div>
+                <h3>Thúc đẩy ứng dụng AI thực tế</h3>
+                <p>Khuyến khích các thành viên tìm kiếm ý tưởng và giải pháp mới để nâng cao hiệu quả công việc hằng ngày.</p>
+              </div>
+            </li>
+            <li class="about__item">
+              <span class="about__badge" aria-hidden="true">02</span>
+              <div>
+                <h3>Lan tỏa văn hóa đổi mới</h3>
+                <p>Chủ động học hỏi, tiếp cận công nghệ mới — đặc biệt là Agentic AI — để thích ứng với xu hướng phát triển của ngành.</p>
+              </div>
+            </li>
+            <li class="about__item">
+              <span class="about__badge" aria-hidden="true">03</span>
+              <div>
+                <h3>Gắn kết đồng đội</h3>
+                <p>Một hoạt động trong chuỗi teambuilding của MSOL, tăng cường sự kết nối và tinh thần đồng đội giữa các thành viên.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <figure class="poster poster--flat reveal" data-delay="1">
+          <img src="assets/hero-wide.gif" alt="Ảnh động bộ nhận diện MSOL Hackathon: nhãn Agentic Innovation màu lime, khối AI isometric với não bộ mạch điện và bánh răng chuyển động." width="1920" height="1080" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ======================= CHỦ ĐỀ ======================= -->
+    <section class="section section--paper" id="topics">
+      <div class="shell">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow">Đấu trường</p>
+          <h2 class="section__title">Chọn 1 trong <span class="hl">2 chủ đề</span></h2>
+          <p class="section__lede">Mỗi team/cá nhân lựa chọn một trong hai chủ đề để thi đấu.</p>
+        </div>
+        <div class="grid-2">
+          <article class="topic reveal">
+            <span class="topic__tag">Track 01</span>
+            <h3 class="topic__title">AI in SDLC</h3>
+            <p class="topic__sub">Software Development Lifecycle</p>
+            <p class="topic__text">
+              Đưa AI/Agentic AI vào vòng đời phát triển phần mềm: từ phân tích yêu cầu, thiết kế,
+              viết code, review, kiểm thử đến vận hành — tăng tốc và nâng chất lượng từng khâu.
+            </p>
+          </article>
+          <article class="topic reveal" data-delay="1">
+            <span class="topic__tag">Track 02</span>
+            <h3 class="topic__title">AI in Enterprise</h3>
+            <p class="topic__sub">Bài toán vận hành doanh nghiệp</p>
+            <p class="topic__text">
+              Giải quyết bài toán nghiệp vụ trong doanh nghiệp bằng AI: tự động hóa quy trình,
+              trợ lý tri thức nội bộ, tối ưu thời gian – chi phí – hiệu suất công việc.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ĐỐI TƯỢNG ======================= -->
+    <section class="section" id="who">
+      <div class="shell">
+        <div class="section__head reveal">
+          <p class="eyebrow">Đối tượng tham gia</p>
+          <h2 class="section__title">Ai có thể <span class="hl">tham gia?</span></h2>
+        </div>
+        <div class="who">
+          <div class="who__item reveal">
+            <strong>🧑‍💻 Mọi thành viên MSOL</strong>
+            <span>Tất cả thành viên của MSOL đều có thể đăng ký tham gia.</span>
+          </div>
+          <div class="who__item reveal" data-delay="1">
+            <strong>👥 Thi theo team 3–8 người</strong>
+            <span>Tham gia theo đội; mỗi cá nhân chỉ thuộc 1 team duy nhất.</span>
+          </div>
+          <div class="who__item reveal" data-delay="2">
+            <strong>🧭 Mentor đồng hành</strong>
+            <span>Khi cần thiết, mỗi PM/Chuyên gia sẽ mentor cho một team — BTC chủ động sắp xếp phù hợp.</span>
+          </div>
+        </div>
+        <div class="callout reveal">
+          <p>
+            <strong>Chưa tìm được đội?</strong> Các thành viên chủ động chọn đội phù hợp với ý tưởng
+            hoặc định hướng của mình. Nếu chưa tìm được, BTC sẽ hỗ trợ kết nối và sắp xếp đội thi
+            để tất cả đều có cơ hội tham gia. Kênh trao đổi thông tin: group
+            <a href="https://join.slack.com/share/enQtMTE2MzUyMzI3OTgyMTAtZWYwYzdmMWRiN2FiMmQ5NWI1MGVjOWJlYTQyYjg4NTk0YTNlNmQ2ZTQzZTI5MDdhMjliMjJjNDhkNjg5ODIzYQ" target="_blank" rel="noopener noreferrer"><strong>Msol Home</strong></a>.
+          </p>
+          <a class="btn btn--primary btn--sm" href="#register">Đăng ký ngay</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= BANNER PHÂN CÁCH ======================= -->
+    <div class="banner-strip" aria-hidden="true">
+      <img src="assets/banner.gif" alt="" width="1600" height="400" loading="lazy" />
+    </div>
+
+    <!-- ======================= TIMELINE ======================= -->
+    <section class="section" id="timeline">
+      <div class="shell">
+        <div class="section__head reveal">
+          <p class="eyebrow">Lịch trình</p>
+          <h2 class="section__title">Cột mốc <span class="hl">không nên bỏ lỡ</span></h2>
+        </div>
+        <div class="timeline__layout">
+          <figure class="poster poster--flat timeline__poster reveal">
+            <img src="assets/timeline.gif" alt="Poster động tổng hợp 5 cột mốc của cuộc thi từ 23/7 đến 14/8." width="1080" height="1350" loading="lazy" />
+          </figure>
+          <ol class="timeline reveal" data-delay="1">
+            <li class="tl-item">
+              <span class="tl-item__marker" aria-hidden="true">23<small>/7</small></span>
+              <div class="tl-item__body">
+                <p class="tl-item__date">Ngày 23/7</p>
+                <h3 class="tl-item__title">Mở cổng đăng ký</h3>
+                <p class="tl-item__text">Công bố chương trình, mở đăng ký tham gia và tiếp nhận ý tưởng từ các đội thi. Đăng ký theo link BTC công bố trên Msol Home.</p>
+              </div>
+            </li>
+            <li class="tl-item">
+              <span class="tl-item__marker" aria-hidden="true">28<small>/7</small></span>
+              <div class="tl-item__body">
+                <p class="tl-item__date">14:00 — Ngày 28/7</p>
+                <h3 class="tl-item__title">Chốt đội thi &amp; ý tưởng</h3>
+                <p class="tl-item__text">Hoàn tất đăng ký, xác nhận danh sách đội thi và ý tưởng tham gia.</p>
+              </div>
+            </li>
+            <li class="tl-item">
+              <span class="tl-item__marker" aria-hidden="true">30<small>/7</small></span>
+              <div class="tl-item__body">
+                <p class="tl-item__date">Ngày 30/7</p>
+                <h3 class="tl-item__title">Kick-off</h3>
+                <p class="tl-item__text">Phổ biến chương trình, trình bày ý tưởng và định hướng phát triển. Mỗi đội cần tối thiểu 1 người tham dự.</p>
+                <span class="tl-item__venue">📍 Phòng họp 1</span>
+              </div>
+            </li>
+            <li class="tl-sprint">
+              <strong>⚡ 14 ngày bứt phá</strong>
+              <span>30/7 – 12/8 · Các đội chính thức build dự án</span>
+            </li>
+            <li class="tl-item">
+              <span class="tl-item__marker" aria-hidden="true">12<small>/8</small></span>
+              <div class="tl-item__body">
+                <p class="tl-item__date">Ngày 12/8</p>
+                <h3 class="tl-item__title">Hạn chót nộp bài thi</h3>
+                <p class="tl-item__text">Các đội hoàn thiện và nộp sản phẩm dự thi trước vòng Demo Day. Bài thi hợp lệ cần nộp đúng ngày quy định.</p>
+              </div>
+            </li>
+            <li class="tl-item tl-item--now">
+              <span class="tl-item__marker" aria-hidden="true">14<small>/8</small></span>
+              <div class="tl-item__body">
+                <p class="tl-item__date">Ngày 14/8</p>
+                <h3 class="tl-item__title">D-Day — Demo Day</h3>
+                <p class="tl-item__text">Các đội pitching, demo sản phẩm trước Ban giám khảo và tham dự lễ trao giải.</p>
+                <span class="tl-item__venue">📍 Pantry</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= GIẢI THƯỞNG ======================= -->
+    <section class="section section--paper" id="prizes">
+      <div class="shell">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow">Giải thưởng</p>
+          <h2 class="section__title">Vinh danh <span class="hl">nhà vô địch</span></h2>
+        </div>
+        <div class="prizes">
+          <article class="prize reveal" data-delay="1">
+            <div class="prize__medal" aria-hidden="true">🥈</div>
+            <p class="prize__rank">Giải nhì</p>
+            <p class="prize__amount">2.000.000<sup>đ</sup></p>
+          </article>
+          <article class="prize prize--first reveal">
+            <div class="prize__medal" aria-hidden="true">🏆</div>
+            <p class="prize__rank">Giải nhất</p>
+            <p class="prize__amount">3.000.000<sup>đ</sup></p>
+          </article>
+          <article class="prize reveal" data-delay="2">
+            <div class="prize__medal" aria-hidden="true">🥉</div>
+            <p class="prize__rank">Giải ba</p>
+            <p class="prize__amount">1.000.000<sup>đ</sup></p>
+          </article>
+        </div>
+        <div class="prize-notes reveal">
+          <p class="prize-note">
+            <span class="prize-note__icon" aria-hidden="true">📣</span>
+            <span>Kết quả chung cuộc được công bố ngay sau khi chương trình kết thúc và cập nhật trên kênh <a href="https://join.slack.com/share/enQtMTE2MzUyMzI3OTgyMTAtZWYwYzdmMWRiN2FiMmQ5NWI1MGVjOWJlYTQyYjg4NTk0YTNlNmQ2ZTQzZTI5MDdhMjliMjJjNDhkNjg5ODIzYQ" target="_blank" rel="noopener noreferrer"><strong>MSOL HOME</strong></a>.</span>
+          </p>
+          <p class="prize-note">
+            <span class="prize-note__icon" aria-hidden="true">⭐</span>
+            <span>Ngoài ra, tất cả thí sinh và mentor sẽ được bộ phận LnD ghi nhận <strong>G-point</strong> vào phần thi đua học tập trong năm 2026.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= THỂ LỆ ======================= -->
+    <section class="section" id="rules">
+      <div class="shell">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow">Thể lệ</p>
+          <h2 class="section__title">Luật chơi <span class="hl">rõ ràng</span></h2>
+          <p class="section__lede">Nắm chắc tiêu chí và quy định trước khi bấm nút đăng ký.</p>
+        </div>
+        <div class="rules reveal">
+          <details class="rule" open>
+            <summary class="rule__summary">
+              <span class="rule__index">01</span>
+              Tiêu chí bài thi hợp lệ
+              <span class="rule__sign" aria-hidden="true"></span>
+            </summary>
+            <div class="rule__body">
+              <ul class="rule__list">
+                <li>Nộp bài dự thi đúng thời hạn.</li>
+                <li>Tham gia đúng đội thi đã đăng ký.</li>
+                <li>Nộp đầy đủ <strong>Slide Presentation, Video Demo và Source Code/Product</strong>.</li>
+                <li>Thuyết trình đúng thời lượng quy định (BTC sẽ công bố sau).</li>
+                <li>Không vi phạm bản quyền hoặc sao chép nguyên trạng sản phẩm của bên thứ ba.</li>
+                <li>Sản phẩm có giải pháp ứng dụng <strong>AI/Agentic AI</strong> để giải quyết vấn đề.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="rule">
+            <summary class="rule__summary">
+              <span class="rule__index">02</span>
+              Quy định về AI và công nghệ
+              <span class="rule__sign" aria-hidden="true"></span>
+            </summary>
+            <div class="rule__body">
+              <ul class="rule__list">
+                <li>Được phép sử dụng các công cụ AI hỗ trợ phát triển sản phẩm.</li>
+                <li>Được phép sử dụng mã nguồn mở, framework và các thư viện có sẵn.</li>
+                <li class="is-warn">Không được sao chép hoàn toàn sản phẩm của bên thứ ba và đăng ký như sản phẩm của đội thi.</li>
+                <li>Đội thi phải hiểu rõ và trình bày được cách thức hoạt động của giải pháp đã xây dựng.</li>
+                <li>Sản phẩm dự thi phải có yếu tố ứng dụng AI/Agentic AI và được phát triển, hoàn thiện trong thời gian diễn ra chương trình.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="rule">
+            <summary class="rule__summary">
+              <span class="rule__index">03</span>
+              Quy định về phần thuyết trình
+              <span class="rule__sign" aria-hidden="true"></span>
+            </summary>
+            <div class="rule__body">
+              <p style="margin-bottom: 0.9rem; color: var(--ink-70);">
+                Để tăng tính ứng dụng thực tế, mỗi đội thi cần làm rõ:
+              </p>
+              <ul class="rule__list">
+                <li>Dự án đang giải quyết <strong>vấn đề gì trong thực tế</strong>?</li>
+                <li>Giải pháp mang lại <strong>giá trị gì về thời gian, chi phí hoặc hiệu suất</strong> công việc?</li>
+              </ul>
+            </div>
+          </details>
+          <details class="rule">
+            <summary class="rule__summary">
+              <span class="rule__index">04</span>
+              Quy định chung
+              <span class="rule__sign" aria-hidden="true"></span>
+            </summary>
+            <div class="rule__body">
+              <ul class="rule__list">
+                <li>Tôn trọng tinh thần học hỏi, hợp tác và sáng tạo.</li>
+                <li>Khuyến khích chia sẻ kiến thức và hỗ trợ lẫn nhau giữa các đội thi.</li>
+                <li>BTC có quyền điều chỉnh lịch trình, thể lệ hoặc cơ cấu giải thưởng trong trường hợp cần thiết.</li>
+                <li>Nếu xảy ra tranh chấp hay mâu thuẫn, quyết định của BTC và BGK là kết quả cuối cùng.</li>
+              </ul>
+              <p class="rule__note">
+                Trường hợp BTC nghi ngờ người tham dự có dấu hiệu gian lận hoặc hành vi vi phạm quy định
+                của chương trình, BTC có quyền loại thành viên đó để đảm bảo tính trung thực của giải đấu.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ĐĂNG KÝ ======================= -->
+    <section class="register section" id="register">
+      <img class="register__bg" src="assets/backdrop.gif" alt="" aria-hidden="true" loading="lazy" width="1920" height="1080" />
+      <div class="shell">
+        <div class="section__head section__head--center reveal">
+          <p class="eyebrow">Join now</p>
+          <h2 class="section__title">Sẵn sàng <span class="hl">bứt phá?</span></h2>
+          <p class="section__lede">
+            Điền thông tin đội thi bên dưới. Hạn chốt danh sách đội &amp; ý tưởng:
+            <strong>14:00 ngày 28/7</strong>.
+          </p>
+        </div>
+
+        <form class="form reveal" id="register-form" novalidate>
+          <div class="form__grid">
+            <div class="field">
+              <label for="f-team">Tên đội <span class="field__req" aria-hidden="true">*</span></label>
+              <input type="text" id="f-team" name="teamName" required autocomplete="organization" placeholder="VD: Agent Avengers" />
+              <p class="field__error" data-error-for="f-team" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="f-size">Số thành viên <span class="field__req" aria-hidden="true">*</span> <span class="field__hint">(3–8 người)</span></label>
+              <input type="number" id="f-size" name="teamSize" required min="3" max="8" inputmode="numeric" placeholder="VD: 5" />
+              <p class="field__error" data-error-for="f-size" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="f-leader">Họ tên trưởng nhóm <span class="field__req" aria-hidden="true">*</span></label>
+              <input type="text" id="f-leader" name="leaderName" required autocomplete="name" placeholder="VD: Nguyễn Văn A" />
+              <p class="field__error" data-error-for="f-leader" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email trưởng nhóm <span class="field__req" aria-hidden="true">*</span></label>
+              <input type="email" id="f-email" name="leaderEmail" required autocomplete="email" placeholder="ten.ban@msol.vn" />
+              <p class="field__error" data-error-for="f-email" aria-live="polite"></p>
+            </div>
+            <div class="field field--full">
+              <fieldset>
+                <legend class="field__legend">Chủ đề dự thi <span class="field__req" aria-hidden="true">*</span></legend>
+                <div class="radio-cards">
+                  <label class="radio-card">
+                    <input type="radio" name="topic" value="AI in SDLC" required />
+                    AI in SDLC
+                  </label>
+                  <label class="radio-card">
+                    <input type="radio" name="topic" value="AI in Enterprise" required />
+                    AI in Enterprise
+                  </label>
+                </div>
+                <p class="field__error" data-error-for="topic" aria-live="polite"></p>
+              </fieldset>
+            </div>
+            <div class="field field--full">
+              <label for="f-idea">Tên ý tưởng <span class="field__req" aria-hidden="true">*</span></label>
+              <input type="text" id="f-idea" name="ideaName" required placeholder="VD: Agent tự động review pull request" />
+              <p class="field__error" data-error-for="f-idea" aria-live="polite"></p>
+            </div>
+            <div class="field field--full">
+              <label for="f-desc">Mô tả ý tưởng <span class="field__req" aria-hidden="true">*</span>
+                <span class="field__hint">— dự án giải quyết vấn đề gì trong thực tế? Mang lại giá trị gì về thời gian / chi phí / hiệu suất?</span>
+              </label>
+              <textarea id="f-desc" name="ideaDescription" required minlength="30" rows="4" placeholder="Mô tả ngắn gọn vấn đề, giải pháp và giá trị mang lại…"></textarea>
+              <p class="field__error" data-error-for="f-desc" aria-live="polite"></p>
+            </div>
+            <div class="field field--full">
+              <label for="f-members">Danh sách thành viên <span class="field__hint">(mỗi dòng một người — có thể bổ sung sau)</span></label>
+              <textarea id="f-members" name="members" rows="3" placeholder="Nguyễn Văn A — Dev&#10;Trần Thị B — QA&#10;…"></textarea>
+            </div>
+            <div class="field field--full">
+              <label class="checkbox">
+                <input type="checkbox" name="needMatching" value="yes" />
+                <span>Tôi/chúng tôi <strong>chưa đủ đội</strong>, nhờ BTC hỗ trợ kết nối và sắp xếp đội thi.</span>
+              </label>
+              <label class="checkbox">
+                <input type="checkbox" name="needMentor" value="yes" />
+                <span>Đội mong muốn được <strong>PM/Chuyên gia mentor</strong> đồng hành (BTC sắp xếp).</span>
+              </label>
+            </div>
+            <!-- Ô đồng ý thể lệ tách riêng để lỗi validate chỉ tô đúng ô này -->
+            <div class="field field--full">
+              <label class="checkbox">
+                <input type="checkbox" name="agreeRules" id="f-agree" required />
+                <span>Tôi đã đọc và đồng ý với <a href="#rules">thể lệ cuộc thi</a>. <span class="field__req" aria-hidden="true">*</span></span>
+              </label>
+              <p class="field__error" data-error-for="f-agree" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit" id="submit-btn">Gửi đăng ký →</button>
+            <!-- Nội dung set bằng JS theo chế độ gửi đang bật (Google Form / email / copy) -->
+            <p class="form__note" id="form-note">
+              Bấm gửi sẽ mở email soạn sẵn tới BTC
+              (<a href="mailto:thuhoai.bt@morsoftware.com"><strong>thuhoai.bt@morsoftware.com</strong></a>).
+              Mọi thông báo được cập nhật trên group
+              <a href="https://join.slack.com/share/enQtMTE2MzUyMzI3OTgyMTAtZWYwYzdmMWRiN2FiMmQ5NWI1MGVjOWJlYTQyYjg4NTk0YTNlNmQ2ZTQzZTI5MDdhMjliMjJjNDhkNjg5ODIzYQ" target="_blank" rel="noopener noreferrer"><strong>Msol Home</strong></a>.
+            </p>
+          </div>
+
+          <div class="form__result" id="form-result" hidden tabindex="-1" role="status">
+            <h3>✅ Thông tin đăng ký đã sẵn sàng!</h3>
+            <p id="form-result-note">
+              Sao chép nội dung dưới đây và gửi vào group
+              <a href="https://join.slack.com/share/enQtMTE2MzUyMzI3OTgyMTAtZWYwYzdmMWRiN2FiMmQ5NWI1MGVjOWJlYTQyYjg4NTk0YTNlNmQ2ZTQzZTI5MDdhMjliMjJjNDhkNjg5ODIzYQ" target="_blank" rel="noopener noreferrer"><strong>Msol Home</strong></a>
+              (hoặc dán vào link đăng ký chính thức khi BTC công bố).
+            </p>
+            <pre id="form-result-text"></pre>
+            <div class="form__result-actions">
+              <button class="btn btn--lime btn--sm" type="button" id="copy-btn">📋 Sao chép nội dung</button>
+              <button class="btn btn--ghost btn--sm" type="button" id="edit-btn">← Chỉnh sửa lại</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer__grid">
+        <div>
+          <h2 class="footer__title">MSOL Hackathon<br /><span class="hl">Agentic Innovation</span></h2>
+          <p>Sân chơi sáng tạo đầu tiên của MSOL — nơi ý tưởng AI trở thành sản phẩm thật.</p>
+        </div>
+        <div>
+          <h3 class="footer__title">Lối tắt</h3>
+          <ul class="footer__list">
+            <li><a href="#about">Về cuộc thi</a></li>
+            <li><a href="#timeline">Lịch trình</a></li>
+            <li><a href="#prizes">Giải thưởng</a></li>
+            <li><a href="#rules">Thể lệ</a></li>
+            <li><a href="#register">Đăng ký</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__title">Thông tin</h3>
+          <ul class="footer__list">
+            <li>📅 23/7 – 14/8</li>
+            <li>💬 Kênh trao đổi: <a href="https://join.slack.com/share/enQtMTE2MzUyMzI3OTgyMTAtZWYwYzdmMWRiN2FiMmQ5NWI1MGVjOWJlYTQyYjg4NTk0YTNlNmQ2ZTQzZTI5MDdhMjliMjJjNDhkNjg5ODIzYQ" target="_blank" rel="noopener noreferrer">group Msol Home</a></li>
+            <li>📧 BTC: <a href="mailto:thuhoai.bt@morsoftware.com">thuhoai.bt@morsoftware.com</a></li>
+            <li>🏢 Kick-off: Phòng họp 1 · D-Day: Pantry</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 MSOL — Make Our dreams Realized</span>
+        <span>MSOL HACKATHON · AGENTIC INNOVATION</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
