@@ -12,7 +12,7 @@
                    log của google-form/create-registration-form.gs.
    2. endpoint   : URL nhận POST JSON (Apps Script Web App / Formspree…).
    3. btcEmail   : mở mailto: với nội dung đã điền sẵn.
-   4. Tất cả rỗng: hiển thị bản tóm tắt để copy gửi vào group Msol Home.
+   4. Tất cả rỗng: hiển thị bản tóm tắt để copy gửi vào group MSOL Home.
 
    Mọi chế độ đều hiện panel tóm tắt để đội thi lưu lại.
    -------------------------------------------------------------------------- */
@@ -38,7 +38,7 @@ googleForm: {
   btcEmail: 'thuhoai.bt@morsoftware.com',
 };
 
-/* Link mời vào group Slack "Msol Home" — kênh trao đổi chính thức của cuộc thi */
+/* Link mời vào group Slack "MSOL Home" — kênh trao đổi chính thức của cuộc thi */
 const MSOL_HOME_URL =
   'https://join.slack.com/share/enQtMTE2MzUyMzI3OTgyMTAtZWYwYzdmMWRiN2FiMmQ5NWI1MGVjOWJlYTQyYjg4NTk0YTNlNmQ2ZTQzZTI5MDdhMjliMjJjNDhkNjg5ODIzYQ';
 
@@ -387,7 +387,7 @@ form.addEventListener('submit', async (e) => {
       submitBtn.textContent = 'Gửi đăng ký →';
       showResult(
         summary,
-        `⚠️ Gửi tự động thất bại (${err.message}). Vui lòng sao chép nội dung dưới đây và gửi vào group <a href="${MSOL_HOME_URL}" target="_blank" rel="noopener noreferrer"><strong>Msol Home</strong></a>.`
+        `⚠️ Gửi tự động thất bại (${err.message}). Vui lòng sao chép nội dung dưới đây và gửi vào group <a href="${MSOL_HOME_URL}" target="_blank" rel="noopener noreferrer"><strong>MSOL Home</strong></a>.`
       );
     }
     return;
@@ -411,7 +411,7 @@ form.addEventListener('submit', async (e) => {
       // Endpoint lỗi → fallback sang chế độ copy, không nuốt lỗi
       showResult(
         summary,
-        `⚠️ Gửi tự động thất bại (${err.message}). Vui lòng sao chép nội dung dưới đây và gửi vào group <a href="${MSOL_HOME_URL}" target="_blank" rel="noopener noreferrer"><strong>Msol Home</strong></a>.`
+        `⚠️ Gửi tự động thất bại (${err.message}). Vui lòng sao chép nội dung dưới đây và gửi vào group <a href="${MSOL_HOME_URL}" target="_blank" rel="noopener noreferrer"><strong>MSOL Home</strong></a>.`
       );
     } finally {
       submitBtn.disabled = false;
@@ -472,7 +472,7 @@ document.getElementById('edit-btn').addEventListener('click', () => {
 (() => {
   const note = document.getElementById('form-note');
   if (!note) return;
-  const slack = `<a href="${MSOL_HOME_URL}" target="_blank" rel="noopener noreferrer"><strong>Msol Home</strong></a>`;
+  const slack = `<a href="${MSOL_HOME_URL}" target="_blank" rel="noopener noreferrer"><strong>MSOL Home</strong></a>`;
   if (isGoogleFormConfigured()) {
     note.innerHTML =
       `Bấm gửi sẽ gửi đăng ký thẳng tới BTC qua Google Form. Mọi thông báo cập nhật trên group ${slack}.`;

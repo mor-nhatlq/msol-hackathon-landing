@@ -905,6 +905,8 @@ a { color: inherit; }
 .rule[open] .rule__sign::after { transform: translate(-50%, -50%) rotate(90deg); }
 
 .rule__body { padding: 1.5rem; }
+.timeline__cta { margin-top: var(--gap-lg); text-align: center; }
+
 .rule__list { display: grid; gap: 0.8rem; }
 .rule__list li {
   /* absolute-positioned marker so mixed inline content (text + strong) flows as one line */

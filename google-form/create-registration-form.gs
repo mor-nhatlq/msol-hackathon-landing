@@ -139,7 +139,7 @@ function createRegistrationForm() {
     .setAllowResponseEdits(false)
     .setConfirmationMessage(
       'Đã nhận đăng ký của đội bạn! BTC sẽ liên hệ qua email. ' +
-        'Mọi thông báo được cập nhật trên group Msol Home.'
+        'Mọi thông báo được cập nhật trên group MSOL Home.'
     );
 
   // Landing page gửi POST ẩn danh (không cookie, khác origin). Nếu form bị giới
