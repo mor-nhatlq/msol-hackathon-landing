@@ -36,7 +36,6 @@
         <a href="#topics">Chủ đề</a>
         <a href="#timeline">Lịch trình</a>
         <a href="#prizes">Giải thưởng</a>
-        <a href="#scoring">Chấm điểm</a>
         <a href="#rules">Thể lệ</a>
         <a class="btn btn--lime btn--sm" href="#register">Join now</a>
       </nav>
@@ -324,66 +323,67 @@
       </div>
     </section>
 
-    <!-- ======================= TIÊU CHÍ CHẤM ĐIỂM ======================= -->
-    <section class="section" id="scoring">
-      <div class="shell">
-        <div class="section__head section__head--center reveal">
-          <p class="eyebrow">Chấm điểm</p>
-          <h2 class="section__title">Tiêu chí <span class="hl">chấm điểm</span></h2>
-          <p class="section__lede">Ban giám khảo chấm theo 5 tiêu chí, tổng 100%.</p>
-        </div>
-        <ul class="criteria reveal">
-          <li class="criterion">
-            <div class="criterion__head">
-              <span class="criterion__name">Giá trị thực tế</span>
-              <span class="criterion__pct">30%</span>
-            </div>
-            <div class="criterion__bar"><span style="--w: 30%;"></span></div>
-          </li>
-          <li class="criterion">
-            <div class="criterion__head">
-              <span class="criterion__name">Khả năng triển khai &amp; mở rộng</span>
-              <span class="criterion__pct">25%</span>
-            </div>
-            <div class="criterion__bar"><span style="--w: 25%;"></span></div>
-          </li>
-          <li class="criterion">
-            <div class="criterion__head">
-              <span class="criterion__name">Chất lượng kỹ thuật <span class="criterion__note">(harness, prompt design, HITL)</span></span>
-              <span class="criterion__pct">20%</span>
-            </div>
-            <div class="criterion__bar"><span style="--w: 20%;"></span></div>
-          </li>
-          <li class="criterion">
-            <div class="criterion__head">
-              <span class="criterion__name">Demo &amp; thuyết trình</span>
-              <span class="criterion__pct">15%</span>
-            </div>
-            <div class="criterion__bar"><span style="--w: 15%;"></span></div>
-          </li>
-          <li class="criterion">
-            <div class="criterion__head">
-              <span class="criterion__name">Ý tưởng</span>
-              <span class="criterion__pct">10%</span>
-            </div>
-            <div class="criterion__bar"><span style="--w: 10%;"></span></div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
     <!-- ======================= THỂ LỆ ======================= -->
     <section class="section section--paper" id="rules">
       <div class="shell">
         <div class="section__head section__head--center reveal">
           <p class="eyebrow">Thể lệ</p>
           <h2 class="section__title">Luật chơi <span class="hl">rõ ràng</span></h2>
-          <p class="section__lede">Nắm chắc tiêu chí và quy định trước khi bấm nút đăng ký.</p>
+          <p class="section__lede">Nắm chắc tiêu chí chấm điểm và quy định trước khi bấm nút đăng ký.</p>
         </div>
         <div class="rules reveal">
           <details class="rule" open>
             <summary class="rule__summary">
               <span class="rule__index">01</span>
+              Tiêu chí chấm điểm của BGK
+              <span class="rule__sign" aria-hidden="true"></span>
+            </summary>
+            <div class="rule__body">
+              <p style="margin-bottom: 1.1rem; color: var(--ink-70);">
+                Ban giám khảo chấm theo 5 tiêu chí, tổng 100%.
+              </p>
+              <ul class="criteria">
+                <li class="criterion">
+                  <div class="criterion__head">
+                    <span class="criterion__name">Giá trị thực tế</span>
+                    <span class="criterion__pct">30%</span>
+                  </div>
+                  <div class="criterion__bar"><span style="--w: 30%;"></span></div>
+                </li>
+                <li class="criterion">
+                  <div class="criterion__head">
+                    <span class="criterion__name">Khả năng triển khai &amp; mở rộng</span>
+                    <span class="criterion__pct">25%</span>
+                  </div>
+                  <div class="criterion__bar"><span style="--w: 25%;"></span></div>
+                </li>
+                <li class="criterion">
+                  <div class="criterion__head">
+                    <span class="criterion__name">Chất lượng kỹ thuật <span class="criterion__note">(harness, prompt design, HITL)</span></span>
+                    <span class="criterion__pct">20%</span>
+                  </div>
+                  <div class="criterion__bar"><span style="--w: 20%;"></span></div>
+                </li>
+                <li class="criterion">
+                  <div class="criterion__head">
+                    <span class="criterion__name">Demo &amp; thuyết trình</span>
+                    <span class="criterion__pct">15%</span>
+                  </div>
+                  <div class="criterion__bar"><span style="--w: 15%;"></span></div>
+                </li>
+                <li class="criterion">
+                  <div class="criterion__head">
+                    <span class="criterion__name">Ý tưởng</span>
+                    <span class="criterion__pct">10%</span>
+                  </div>
+                  <div class="criterion__bar"><span style="--w: 10%;"></span></div>
+                </li>
+              </ul>
+            </div>
+          </details>
+          <details class="rule" open>
+            <summary class="rule__summary">
+              <span class="rule__index">02</span>
               Tiêu chí bài thi hợp lệ
               <span class="rule__sign" aria-hidden="true"></span>
             </summary>
@@ -400,7 +400,7 @@
           </details>
           <details class="rule" open>
             <summary class="rule__summary">
-              <span class="rule__index">02</span>
+              <span class="rule__index">03</span>
               Quy định về AI và công nghệ
               <span class="rule__sign" aria-hidden="true"></span>
             </summary>
@@ -416,7 +416,7 @@
           </details>
           <details class="rule" open>
             <summary class="rule__summary">
-              <span class="rule__index">03</span>
+              <span class="rule__index">04</span>
               Quy định về phần thuyết trình
               <span class="rule__sign" aria-hidden="true"></span>
             </summary>
@@ -432,7 +432,7 @@
           </details>
           <details class="rule" open>
             <summary class="rule__summary">
-              <span class="rule__index">04</span>
+              <span class="rule__index">05</span>
               Quy định chung
               <span class="rule__sign" aria-hidden="true"></span>
             </summary>
@@ -583,7 +583,6 @@
             <li><a href="#about">Về cuộc thi</a></li>
             <li><a href="#timeline">Lịch trình</a></li>
             <li><a href="#prizes">Giải thưởng</a></li>
-            <li><a href="#scoring">Chấm điểm</a></li>
             <li><a href="#rules">Thể lệ</a></li>
             <li><a href="#register">Đăng ký</a></li>
           </ul>

@@ -70,7 +70,7 @@ navLinks.addEventListener('click', (e) => {
 });
 
 // Tô đậm mục nav tương ứng với section đang hiển thị
-const sectionIds = ['about', 'topics', 'timeline', 'prizes', 'scoring', 'rules', 'register'];
+const sectionIds = ['about', 'topics', 'timeline', 'prizes', 'rules', 'register'];
 const navAnchors = new Map(
   [...navLinks.querySelectorAll('a[href^="#"]')].map((a) => [a.getAttribute('href').slice(1), a])
 );
