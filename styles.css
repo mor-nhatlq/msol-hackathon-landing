@@ -1190,6 +1190,8 @@ fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 0.45rem; }
   margin-bottom: 0.9rem;
 }
 .footer__title .hl { background: var(--lime); color: var(--ink); padding: 0 6px; }
+/* Logo bộ nhận diện (bản chữ trắng cho nền tối) thay tiêu đề brand ở footer */
+.footer__logo { display: block; width: min(240px, 72%); height: auto; }
 .footer p, .footer li { color: rgba(255, 255, 255, 0.72); font-size: 0.93rem; }
 .footer__list { display: grid; gap: 0.55rem; }
 .footer__list a { text-decoration: none; transition: color 0.2s; }

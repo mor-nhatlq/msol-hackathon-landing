@@ -1,6 +1,6 @@
 # MSOL Agentic Innovation Hackathon — Landing page
 
-Trang landing page quảng bá cuộc thi **MSOL Agentic Innovation Hackathon** (23/7 – 14/8).
+Trang landing page quảng bá cuộc thi **MSOL Agentic Innovation Hackathon** (22/7 – 14/8).
 Trang tĩnh thuần (HTML/CSS/JS), không cần build, mở trực tiếp hoặc host trên GitHub Pages.
 
 🔗 **Live:** https://mor-nhatlq.github.io/msol-hackathon-landing/
