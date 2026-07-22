@@ -43,7 +43,7 @@ const MSOL_HOME_URL =
   'https://join.slack.com/share/enQtMTE2MzUyMzI3OTgyMTAtZWYwYzdmMWRiN2FiMmQ5NWI1MGVjOWJlYTQyYjg4NTk0YTNlNmQ2ZTQzZTI5MDdhMjliMjJjNDhkNjg5ODIzYQ';
 
 /* --------------------------------------------------------------------------
-   Nav: trạng thái dính + menu mobile + đánh dấu mục đang xem
+Nav: trạng thái dính + menu mobile + đánh dấu mục đang xem
    -------------------------------------------------------------------------- */
 const nav = document.getElementById('nav');
 const navToggle = document.querySelector('.nav__toggle');
@@ -93,7 +93,7 @@ sectionIds.forEach((id) => {
 });
 
 /* --------------------------------------------------------------------------
-   Đếm ngược tới Kick-off (30/7, giờ VN) — mốc lấy từ data-deadline trên #countdown
+   Đếm ngược tới hạn đăng ký (14:00 28/7, giờ VN) — mốc lấy từ data-deadline trên #countdown
    -------------------------------------------------------------------------- */
 const countdown = document.getElementById('countdown');
 if (countdown) {
@@ -115,7 +115,7 @@ if (countdown) {
     if (diff <= 0) {
       // Qua mốc → dùng nhãn khai báo cạnh data-deadline trong HTML
       document.getElementById('countdown-label').textContent =
-        countdown.dataset.expiredLabel || 'Kick-off đã bắt đầu — hẹn gặp tại Phòng họp 1! 🚀';
+        countdown.dataset.expiredLabel || 'Đã hết hạn đăng ký — hẹn gặp tại Kick-off 30/7! 🚀';
       Object.values(units).forEach((el) => (el.textContent = '00'));
       if (timer) clearInterval(timer);
       return;
